@@ -26,4 +26,10 @@ Seleccionas la opción **Java Application** y luego seleccionas la opción **Nex
 
 ## 5. Paso Cinco
 
+Escoges el nombre que le quieres poner a tu proyecto y seleccionas **Finish**
+
+![Captura de pantalla 2024-10-10 115012](https://github.com/user-attachments/assets/6bcc9a3d-1ee5-4fa8-b2a9-45a643e6cdeb)
+
+## 6. Paso Seis
+
 
