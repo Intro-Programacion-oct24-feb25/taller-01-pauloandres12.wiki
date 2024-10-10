@@ -32,4 +32,14 @@ Escoges el nombre que le quieres poner a tu proyecto y seleccionas **Finish**
 
 ## 6. Paso Seis
 
+Ya creado nuestro proyecto, escribimos el siguiente código y dejamos un comentario. 
+
+![Captura de pantalla 2024-10-10 120403](https://github.com/user-attachments/assets/91ff05e9-ff33-43c7-951f-e306877a8119)
+
+## 7. Paso Siete
+
+Ejecutamos nuestro proyecto con F6 y listo. 
+
+![Captura de pantalla 2024-10-10 120256](https://github.com/user-attachments/assets/3475ea75-2e78-4161-b208-d3a81f042e9e)
+
 
