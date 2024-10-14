@@ -30,5 +30,15 @@
 
 ![image](https://github.com/user-attachments/assets/0f1a3914-263b-44f8-b7e8-e0e31473f771)
 
-### 2. 
+### 2. Seleccionamos la opcion de descargar 
+
+![Captura de pantalla 2024-10-14 185213](https://github.com/user-attachments/assets/bd135f13-f6d8-4e2d-94d5-09b5ed5e0729)
+
+### 3. Una vez ya descargado, seleccionamos la opcion de **Next**
+
+![Captura de pantalla 2024-10-14 185424](https://github.com/user-attachments/assets/ac1c3333-9f1e-4320-8776-3f34c766e227)
+
+### 4. Seleccionamos las casillas marcadas en la imagen y presionamos **Next**
+
+![Captura de pantalla 2024-10-14 185549](https://github.com/user-attachments/assets/d59db425-e645-4a13-b713-a9ca02648145)
 
