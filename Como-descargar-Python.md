@@ -12,9 +12,9 @@
 
 ![Captura de pantalla 2024-10-14 173220](https://github.com/user-attachments/assets/a37888b9-4b8f-40ec-83a1-3e23432ea710)
 
-### 4. Se abrira una pestaña, y seleccionamos la opcion Install Now
+### 4. Se abrira una pestaña, marcamos las casillas de la parte de abajo y seleccionamos la opcion Install Now
 
-![Captura de pantalla 2024-10-14 173335](https://github.com/user-attachments/assets/2ab351e2-4dfe-4b1b-8b2a-f802180045be)
+![Captura de pantalla 2024-10-14 174400](https://github.com/user-attachments/assets/5ced7c16-fca0-4a36-af9d-aa129b71f773)
 
 ### 5. Cuando el proceso este terminado, se abrira una pestaña y seleccionamos la opcion Close
 
