@@ -24,4 +24,4 @@
 
 ![Captura de pantalla 2024-10-14 173926](https://github.com/user-attachments/assets/002cbf16-8634-469e-a8ca-72cae67409cf)
 
-
+# Ahora vamos con los pasos para descargar el editor de codigo "PyCharm"
