@@ -1,6 +1,6 @@
 # Pasos para instalar Java
 
-### 1. Nos dirigimos al siguiente enlace en nuestro navegador https://www.oracle.com/java/technologies/downloads/ 
+1. Nos dirigimos al siguiente enlace en nuestro navegador https://www.oracle.com/java/technologies/downloads/ 
 
 ![Captura de pantalla 2024-10-15 164510](https://github.com/user-attachments/assets/a25b30b2-8838-4668-9e60-81dca30f3989)
 
