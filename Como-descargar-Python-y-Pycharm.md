@@ -24,7 +24,7 @@
 
 ![Captura de pantalla 2024-10-14 173926](https://github.com/user-attachments/assets/002cbf16-8634-469e-a8ca-72cae67409cf)
 
-# Pasos para descargar el editor de codigo "PyCharm"
+# Pasos para instalar el editor de codigo "PyCharm"
 
 1. Copiamos el siguiente enlace en nuestro navegador **https://www.jetbrains.com/es-es/pycharm/download/?section=windows**, el cual nos enviara a la siguiente pagina 
 
