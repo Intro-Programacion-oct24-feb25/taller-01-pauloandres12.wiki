@@ -42,3 +42,8 @@
 
 ![Captura de pantalla 2024-10-14 185549](https://github.com/user-attachments/assets/d59db425-e645-4a13-b713-a9ca02648145)
 
+### 5. Presionamos Install y esperamos a que termine la instalacion 
+
+![Captura de pantalla 2024-10-14 185719](https://github.com/user-attachments/assets/605350be-9f89-4e9a-a896-f1d98844945b)
+
+### 6. Una vez ya descargado, seleccionamos la opcion de **Run Phycharm** y presionamos **Finish** 
