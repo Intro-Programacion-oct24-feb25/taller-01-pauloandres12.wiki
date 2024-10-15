@@ -47,3 +47,15 @@
 ![Captura de pantalla 2024-10-14 185719](https://github.com/user-attachments/assets/605350be-9f89-4e9a-a896-f1d98844945b)
 
 ### 6. Una vez ya descargado, seleccionamos la opcion de **Run Phycharm** y presionamos **Finish** 
+
+![Captura de pantalla 2024-10-14 185935](https://github.com/user-attachments/assets/80b802df-1167-457c-8296-d822a0337d39)
+
+### 7. Aceptamos los terminos y condiciones 
+
+![Captura de pantalla 2024-10-14 190040](https://github.com/user-attachments/assets/2b022e90-1df0-4823-9f4f-1266694c48df)
+
+### 8. Y ya tendriamos instalado el editor de codigo PyCharm
+
+![Captura de pantalla 2024-10-14 190251](https://github.com/user-attachments/assets/5fa33eee-54ac-4c07-a2f1-8de6e478971d)
+
+
