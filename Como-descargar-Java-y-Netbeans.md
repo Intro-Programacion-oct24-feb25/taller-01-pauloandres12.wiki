@@ -24,3 +24,4 @@
 
 ![Captura de pantalla 2024-10-15 165234](https://github.com/user-attachments/assets/3ef95005-0b86-49be-89a9-7a7abf58e94c)
 
+# Pasos para instalar Netbeans 
